@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Page</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f2f4f7;
+}
+
+.card {
+    width: 320px;
+    padding: 30px;
+    margin: 20px;
+    background: #ffffff;
+    border: 10px outset #bbb;
+    border-radius: 6px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.15);
+}
+
+h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #bbbbbb;
+    color: white;
+    border: 2px solid #3e8e41;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.links a {
+    color: #333;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h2>Welcome</h2>
+
+<form id="loginForm">
+
+    <!-- IMPORTANT: Added IDs -->
+    <input type="email" id="loginUser" placeholder="Email" required>
+    <input type="password" id="loginPass" placeholder="Password (Min 8 chars)" minlength="8" required>
+
+    <!-- Captcha -->
+    <div id="captchaBox" style="margin-bottom:12px;"></div>
+    <input type="text" id="captchaInput" placeholder="Enter Captcha Answer" required>
+
+    <button type="submit">Login</button>
+</form>
+
+<div class="links">
+    <a href="form.html">Forgot Password?</a>
+    <a href="signup.html">Sign up</a>
+</div>
+</div>
+
+<script>
+let num1, num2, correctAnswer;
+
+// Generate Captcha
+function generateCaptcha() {
+    num1 = Math.floor(Math.random() * 10);
+    num2 = Math.floor(Math.random() * 10);
+    correctAnswer = num1 + num2;
+
+    document.getElementById("captchaBox").innerHTML =
+        "Captcha: " + num1 + " + " + num2 + " = ?";
+}
+
+generateCaptcha();
+
+// Handle Login Submit
+document.getElementById("loginForm").addEventListener("submit", function (event) {
+
+    event.preventDefault(); // stop page reload
+
+    let enteredUser = document.getElementById("loginUser").value;
+    let enteredPass = document.getElementById("loginPass").value;
+    let userCaptcha = document.getElementById("captchaInput").value;
+
+    let storedUser = localStorage.getItem("username");
+    let storedPass = localStorage.getItem("password");
+
+    // Check captcha first
+    if (parseInt(userCaptcha) !== correctAnswer) {
+        alert("Captcha is incorrect!");
+        generateCaptcha();
+        return;
+    }
+
+    // Check username & password
+    if (enteredUser === storedUser && enteredPass === storedPass) {
+        alert("Login Successful!");
+    } else {
+        alert("Invalid Email or Password!");
+    }
+
+});
+</script>
+
+</body>
+</html>

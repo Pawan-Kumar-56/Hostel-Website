@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Map Example</title>
+</head>
+<body>
+
+<h2>Clickable Image Map</h2>
+
+<!-- Image with map -->
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEztWzkKFIsUSBZXPogyev7vXYjESPaYM-SQ&s"
+     alt="Sample Image"
+     usemap="#myMap"
+     width="400"
+     height="300">
+
+<!-- Map Definition -->
+<map name="myMap">
+
+    <!-- Rectangle Area -->
+    <area shape="rect"
+          coords="50,50,200,150"
+          href="https://www.google.com"
+          alt="Google">
+
+    <!-- Circle Area -->
+    <area shape="circle"
+          coords="300,150,50"
+          href="https://www.wikipedia.org"
+          alt="Wikipedia">
+
+</map>
+
+</body>
+</html>

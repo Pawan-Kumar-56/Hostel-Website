@@ -1,0 +1,81 @@
+/*
+Program: Authentication Page Styling
+Description: CSS used to style login and signup pages
+to make them visually appealing and user friendly.
+*/
+
+#message {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#6a11cb,#2575fc);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:0;
+}
+
+/* Form Container */
+
+.container{
+background:white;
+padding:30px;
+border-radius:10px;
+width:320px;
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+
+h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+/* Labels */
+
+label{
+font-weight:bold;
+display:block;
+margin-top:10px;
+}
+
+/* Input Fields */
+
+input{
+width:100%;
+padding:10px;
+margin-top:5px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+/* Button */
+
+button{
+width:100%;
+padding:10px;
+margin-top:15px;
+background:#2575fc;
+border:none;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1a5edb;
+}
+
+/* Links */
+
+.link{
+text-align:center;
+margin-top:10px;
+}

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H4 Hostel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+    background: #0f172a;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+}
+
+.navbar h2 {
+    color: #38bdf8;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+    url("https://content.jdmagicbox.com/comp/kurukshetra/v7/9999p1744.1744.170608142147.k4v7/catalogue/dronacharya-bhavan-h4-thanesar-kurukshetra-hostels-jluat7bl2a.jpg");
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: #38bdf8;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 80px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.1);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #444;
+    text-align: center;
+}
+
+/* IMAGE */
+.img-box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* MAP */
+iframe {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    margin-top: 40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>H4 Hostel</h2>
+    <div>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+        <a href="form.html">Leave Form</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>Welcome to H4 Hostel</h1>
+        <p>Comfort • Community • Convenience</p>
+        <button onclick="location.href='form.html'">Apply for Leave</button>
+    </div>
+</div>
+
+<!-- FACILITIES -->
+<div class="section">
+    <h2>Facilities</h2>
+    <div class="cards">
+        <div class="card">Single Rooms</div>
+        <div class="card">Wi-Fi & LAN</div>
+        <div class="card">24x7 Electricity</div>
+        <div class="card">Mess Facility</div>
+    </div>
+</div>
+
+<!-- SERVICES -->
+<div class="section">
+    <h2>Services</h2>
+    <div class="cards">
+        <div class="card">Cleaning</div>
+        <div class="card">Hygienic Food</div>
+        <div class="card">TV Room</div>
+        <div class="card">Support Staff</div>
+    </div>
+</div>
+
+<!-- RULES -->
+<div class="section">
+    <h2>Rules</h2>
+    <div class="cards">
+        <div class="card">No Ragging</div>
+        <div class="card">No Smoking</div>
+        <div class="card">Fine on Damage</div>
+    </div>
+</div>
+
+<!-- TABLE -->
+<div class="section">
+    <h2>Hostel Stats</h2>
+    <table>
+        <tr>
+            <th>Total Rooms</th>
+            <th>Available</th>
+            <th>Capacity</th>
+            <th>Fee</th>
+        </tr>
+        <tr>
+            <td>234</td>
+            <td>38</td>
+            <td>1</td>
+            <td>₹35000</td>
+        </tr>
+    </table>
+</div>
+
+<!-- IMAGE -->
+<div class="section img-box">
+    <h2>Hostel View (Interactive)</h2>
+
+    <img src="https://content.jdmagicbox.com/comp/kurukshetra/g4/9999p1744.1744.170928112718.g3g4/catalogue/nit-hostel-thanesar-kurukshetra-hostels-v2g620mbig-250.jpg"
+         usemap="#hostelMap"
+         style="width:100%; max-width:600px; border-radius:10px;">
+
+    <map name="hostelMap">
+        <area shape="rect" coords="0,0,600,120" href="https://www.spotify.com">
+        <area shape="rect" coords="0,120,600,350" href="https://www.youtube.com">
+        <area shape="rect" coords="0,350,600,600" href="https://www.nitkkr.ac.in">
+    </map>
+</div>
+
+<!-- MAP -->
+<div class="section">
+    <h2>Location</h2>
+
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3286.0456467760105!2d76.81744795196283!3d29.947799873836527!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390e3f04f3b06621%3A0x7ef24a8964e1a245!2sROOM%20NO%20365%20hostel%204!5e1!3m2!1sen!2sin!4v1769677520594!5m2!1sen!2sin"
+        height="400"
+        style="border:0; width:100%; border-radius:10px;"
+        loading="lazy">
+    </iframe>
+</div>
+
+<div class="section">
+    <h2>Campus Highlights</h2>
+
+    <marquee scrollamount="10">
+        <img src="https://ct-group.com/us/wp-content/uploads/sites/2/2023/05/eurovision.jpg"
+             width="250" style="margin-right:20px; border-radius:10px;">
+        
+        <img src="https://content.jdmagicbox.com/comp/kurukshetra/v7/9999p1744.1744.170608142147.k4v7/catalogue/dronacharya-bhavan-h4-thanesar-kurukshetra-hostels-jluat7bl2a.jpg"
+             width="250" style="border-radius:10px;">
+    </marquee>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>© 2026 H4 Hostel | NIT Kurukshetra</p>
+</div>
+
+</body>
+</html>

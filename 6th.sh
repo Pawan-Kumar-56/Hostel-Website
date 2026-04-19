@@ -1,0 +1,1 @@
+# that take two number as argument and prints the result of raising the first power to the number of second number 

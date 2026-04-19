@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Faculty Feedback Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        form {
+            width: 400px;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .rating {
+            margin-top: 5px;
+        }
+
+        .rating label {
+            font-weight: normal;
+            display: inline;
+            margin-right: 10px;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 10px;
+            background-color: #0077b5;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #005f8f;
+        }
+    </style>
+</head>
+
+<body>
+
+<form>
+    <h2>Faculty Feedback Form</h2>
+
+    <!-- Student Name -->
+    <label for="name">Student Name</label>
+    <input type="text" id="name" name="name" required
+           placeholder="Enter your full name">
+
+    <!-- Student Email -->
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required
+           placeholder="example@email.com">
+
+    <!-- Faculty Name -->
+    <label for="faculty">Faculty Name</label>
+    <select id="faculty" name="faculty" required>
+        <option value="">-- Select Faculty --</option>
+        <option value="faculty1">Dr. A. Sharma</option>
+        <option value="faculty2">Prof. R. Verma</option>
+        <option value="faculty3">Dr. S. Gupta</option>
+    </select>
+
+    <!-- Rating -->
+    <label>Rating</label>
+    <div class="rating">
+        <input type="radio" id="excellent" name="rating" value="Excellent" required>
+        <label for="excellent">Excellent</label>
+
+        <input type="radio" id="good" name="rating" value="Good">
+        <label for="good">Good</label>
+
+        <input type="radio" id="average" name="rating" value="Average">
+        <label for="average">Average</label>
+
+        <input type="radio" id="poor" name="rating" value="Poor">
+        <label for="poor">Poor</label>
+    </div>
+
+    <!-- Positive Aspects -->
+    <label for="positive">Positive Aspects</label>
+    <textarea id="positive" name="positive" rows="3" required
+              placeholder="Mention positive aspects of the faculty"></textarea>
+
+    <!-- Areas for Improvement -->
+    <label for="improvement">Areas for Improvement</label>
+    <textarea id="improvement" name="improvement" rows="3" required
+              placeholder="Mention areas where improvement is needed"></textarea>
+
+    <!-- Submit Button -->
+    <button type="submit">Submit Feedback</button>
+</form>
+
+</body>
+</html>

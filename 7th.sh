@@ -1,0 +1,1 @@
+# bash script that utilizes a whie loop nto conyuinouly geneartev  a random number between 1 and 50 until it generates a number divisible by 3.

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical Leave Application Form</title>
+</head>
+<body>
+
+<h2>Student Medical Leave Application</h2>
+
+<form action="login.html" method="POST"  >
+
+    <fieldset>
+        <legend>Student Information</legend>
+        <label for="student_name">Student Name:</label><br>
+        <input type="text" id="student_name" name="student_name" required placeholder="Student name" autocomplete="off"><br><br>
+
+        <label for="student_id">Student ID:</label><br>
+        <input type="text" id="student_id" name="student_id" required placeholder="Student ID:"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Email ID:" novalidate><br><br>
+
+        <label for="phone">Phone NO.</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="Phone Number" pattern="\+91-[7-9]-[0-9]{4}-[0-9]{5}">
+    </fieldset>
+
+    <fieldset>
+        <legend>Leave Duration</legend>
+        <label for="start_date">Leave Start Date:</label><br>
+        <input type="date" id="start_date" name="start_date" min="2026-02-05"><br><br>
+
+        <label for="end_date">Leave End Date:</label><br>
+        <input type="date" id="end_date" name="end_date" max="2026-02-20" ><br><br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Reason Details</legend>
+        <label for="reason">Reason for Medical Leave:</label><br>
+        <textarea id="reason" name="reason" rows="4" cols="40"></textarea><br><br>
+
+        <label>Reason Type:</label><br>
+        <input type="radio" id="urgent" name="reason_type" value="Urgent">
+        <label for="urgent">Urgent</label><br>
+        
+        <input type="radio" id="medical" name="reason_type" value="Medical">
+        <label for="medical">Medical</label><br>
+        
+        <input type="radio" id="going_home" name="reason_type" value="Going Home">
+        <label for="going_home">Going Home</label><br>
+        
+        <input type="radio" id="other_reason" name="reason_type" value="Other">
+        <label for="other_reason">Other</label><br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Travel Information</legend>
+        <label>Where are you going?</label><br>
+        <input type="checkbox" id="home" name="place[]" value="Home">
+        <label for="home">Home</label><br>
+        
+        <input type="checkbox" id="hospital" name="place[]" value="Hospital">
+        <label for="hospital">Hospital</label><br>
+        
+        <input type="checkbox" id="relative" name="place[]" value="Relative House">
+        <label for="relative">Relative House</label><br>
+        
+        <input type="checkbox" id="other_place_check" name="place[]" value="Other">
+        <label for="other_place_check">Other</label><br><br>
+
+        <label for="other_place">If Other, please specify:</label><br>
+        <input type="text" id="other_place" name="other_place"><br>
+    </fieldset>
+
+    <br>
+    <input type="submit" value="Submit">
+
+</form>
+<!-- <form action="1.php">
+    <fieldset>
+        <legend>This is another form only for testing</legend>
+        <label for="emg">Emergency cars: </label>
+        <select name="emg" id="emg" size="3" multiple>
+            <option value="911">911</option>
+            <option value="100">100</option>
+            <option value="112">112</option>
+            <option value="102">102</option>
+            <option value="103">103</option>
+        </select>
+    </fieldset>
+
+</form> -->
+
+</body>
+</html>
